@@ -15,7 +15,7 @@ import java.util.UUID;
 @NoArgsConstructor
 @AllArgsConstructor
 
-public class animal {
+public class Animal {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

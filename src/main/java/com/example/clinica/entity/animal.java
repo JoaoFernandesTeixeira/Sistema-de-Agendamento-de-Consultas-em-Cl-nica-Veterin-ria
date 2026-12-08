@@ -7,6 +7,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.UUID;
+
 @Entity
 @Getter
 @Setter
@@ -17,11 +19,11 @@ public class animal {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-
-    private Long id;
+    private UUID id;
 
     private String nome;
 
-    @ManyToOne
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "tutor_id", nullable = false)
     private Tutor tutor;
 }

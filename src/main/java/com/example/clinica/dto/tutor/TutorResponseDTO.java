@@ -1,4 +1,4 @@
-package com.example.clinica.dto;
+package com.example.clinica.dto.tutor;
 
 import lombok.*;
 import java.util.UUID;

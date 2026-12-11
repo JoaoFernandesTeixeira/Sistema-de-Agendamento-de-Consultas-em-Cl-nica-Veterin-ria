@@ -1,4 +1,4 @@
-package com.example.clinica.dto;
+package com.example.clinica.dto.tutor;
 
 import jakarta.validation.constraints.*;
 import lombok.Getter;
